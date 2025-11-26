@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motorcycle Buy & Sell</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: #fff;
+    }
+
+    header {
+        text-align: center;
+        padding: 30px;
+        background: #222;
+        font-size: 32px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        border-bottom: 3px solid #ff3b3b;
+    }
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        padding: 40px;
+    }
+
+    .left {
+        width: 50%;
+        font-size: 20px;
+        line-height: 1.7;
+    }
+
+    .left i {
+        color: #ff3b3b;
+        margin-right: 10px;
+    }
+
+    /* Animated Motorcycle */
+    .right {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .moto {
+        width: 350px;
+        animation: float 3s infinite ease-in-out;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0px); }
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #222;
+        border-top: 2px solid #ff3b3b;
+        font-size: 14px;
+        margin-top: 40px;
+    }
+</style>
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+    Motorcycle Buy & Sell
+</header>
+
+<div class="container">
+    <div class="left">
+        <p><i class="fa fa-motorcycle"></i> Find the best new & used motorcycles.</p>
+        <p><i class="fa fa-dollar-sign"></i> Sell your bike fast with our marketplace.</p>
+        <p><i class="fa fa-tools"></i> Verified sellers and maintained motorcycles.</p>
+        <p><i class="fa fa-shield-alt"></i> Safe, secure and trusted platform.</p>
+    </div>
+
+    <div class="right">
+        <!-- You can replace the image link with any motorcycle PNG -->
+        <img class="moto" src="8f3207164e98614b25932a6f18e98d6d.gif"alt="Motorcycle">
+    </div>
+</div>
+
+<footer>
+<footer>
+    © 2025 Motorcycle Buy & Sell — All rights reserved. Reference site example.
+</footer>
+
+</body>
+</html>
